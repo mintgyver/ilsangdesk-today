@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "days": [
+    {
+      "cards": [
+        {
+          "body": "오늘 서울은 아침 기온이 영하 5도 안팎으로 춥고, 낮에도 4도 안팎에 머물 전망입니다. 미세먼지 농도도 민감한 분들이 주의할 수준으로 나타나고 있어, 호흡기가 약하다면 마스크를 챙기는 편이 좋습니다. 해가 지면 다시 영하로 내려가니 저녁 일정이 있다면 방한에 신경 쓰세요.",
+          "comment": "지역마다 기온과 미세먼지 수준이 다르니, 외출 전 내 동네 예보를 한 번 더 확인하세요.",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2026-12-30-weather.webp",
+          "short": "두꺼운 외투에 마스크까지 챙기세요.",
+          "sourceLabel": "weather.com 서울 날씨",
+          "sourceUrl": "https://weather.com/kr/city/seoul/hourbyhour",
+          "tag": "오늘 날씨",
+          "title": "서울 아침 영하 5도, 낮 4도 안팎"
+        },
+        {
+          "body": "2027년 최저임금은 시간급 10,700원으로, 올해 10,320원보다 380원 오릅니다. 주 40시간 근무 기준 월 환산액은 2,236,300원이며, 업종 구분 없이 모든 사업장에 같게 적용됩니다. 아르바이트를 하거나 직원을 고용하고 있다면 새해 첫 급여부터 기준이 달라지는지 확인해 두세요.",
+          "comment": "12월 31일까지 일한 시간은 올해 기준, 1월 1일부터 일한 시간은 새 기준이 적용됩니다.",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2026-12-30-minimum-wage.webp",
+          "short": "1월 1일부터 모든 사업장에 적용돼요.",
+          "sourceLabel": "고용노동부",
+          "sourceUrl": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19744",
+          "tag": "제도 일정",
+          "title": "내년 최저임금 시급 10,700원"
+        },
+        {
+          "body": "새해 첫날인 1월 1일은 금요일로, 주말까지 이어져 사흘 연휴가 됩니다. 내일인 12월 31일 목요일까지 쉬면 나흘을 연달아 쉴 수 있습니다. 은행과 관공서, 택배 일정은 연휴 전후로 달라질 수 있으니 기한이 있는 업무는 오늘과 내일 안에 정리해 두는 편이 좋습니다.",
+          "comment": "해돋이를 보러 간다면 연휴 첫날 새벽 도로와 주차가 붐빌 수 있어 여유 있게 움직이세요.",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2026-12-30-newyear.webp",
+          "short": "12월 31일 쉬면 나흘 연휴가 돼요.",
+          "sourceLabel": "우주항공청 2027년 월력요항",
+          "sourceUrl": "https://www.kasa.go.kr/bbs/BBSMSTR_000000000018/view.do?nttId=B000000003234Li6nD2",
+          "tag": "공휴일",
+          "title": "신정 연휴, 금요일부터 사흘"
+        },
+        {
+          "body": "올해 연말정산 공제 대상이 되는 카드 사용과 연금저축·IRP 납입은 내일 12월 31일까지의 분입니다. 일상의 책상 연말정산 계산기에 총급여와 카드 사용액을 넣으면 최저사용금액인 총급여의 25%를 넘겼는지 바로 볼 수 있습니다. 공제 자료를 모아 보는 간소화 서비스는 내년 1월 15일 개통 예정입니다.",
+          "comment": "공제를 위해 필요 없는 지출을 만들기보다, 이미 계획한 납입의 기한을 놓치지 않는 것이 핵심입니다.",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2026-12-30-tax-calc.webp",
+          "short": "계산기로 최저사용금액부터 확인해요.",
+          "sourceLabel": "일상의 책상 연말정산 계산기",
+          "sourceUrl": "https://ilsangdesk.com/calculator/year-end-tax/",
+          "tag": "오늘의 도구",
+          "title": "연말정산, 내일이 지출·납입 마감"
+        }
+      ],
+      "date": "2026-12-30",
+      "summary": "2026년의 마지막 수요일입니다. 오늘은 추운 아침 날씨와 내일 마감되는 연말 일정, 새해 첫날부터 달라지는 최저임금과 신정 연휴를 카드로 정리했습니다. 각 카드의 해설은 직접 쓴 문장이며, 자세한 기준은 출처에서 확인할 수 있습니다.",
+      "title": "올해 마지막 수요일, 새해 준비 체크"
+    },
     {
       "date": "2026-12-29",
       "title": "연말 마감 이틀 전, 오늘 챙길 것",
