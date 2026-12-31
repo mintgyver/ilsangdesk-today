@@ -6,7 +6,11 @@
     "회의·요약",
     "발표·디자인",
     "조사·검색",
-    "이미지·영상"
+    "번역·언어",
+    "데이터·엑셀",
+    "코딩·앱 제작",
+    "이미지·영상",
+    "음성·음악"
   ],
   "tools": [
     {
@@ -23,7 +27,8 @@
       "price": "부분유료",
       "color": "#0e7a5f",
       "initial": "C",
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "favicon": "https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon.6a33781f61.svg"
     },
     {
       "name": "Claude",
@@ -43,6 +48,76 @@
       "added": "2026-12-31"
     },
     {
+      "name": "Gemini",
+      "url": "https://gemini.google.com/",
+      "description": "구글 문서와 메일 흐름에 붙여 쓰기 좋은 AI예요.",
+      "categories": [
+        "문서·글쓰기",
+        "조사·검색"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "조사"
+      ],
+      "price": "부분유료",
+      "color": "#3b6fd4",
+      "initial": "G",
+      "added": "2026-12-31",
+      "favicon": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "url": "https://copilot.microsoft.com/",
+      "description": "워드와 아웃룩 같은 마이크로소프트 업무 도구와 함께 쓰기 좋아요.",
+      "categories": [
+        "문서·글쓰기",
+        "회의·요약"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "오피스"
+      ],
+      "price": "부분유료",
+      "color": "#2564cf",
+      "initial": "M",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Notion AI",
+      "url": "https://www.notion.com/product/ai",
+      "description": "노션 문서 안에서 초안 작성과 회의 내용 정리를 도와줘요.",
+      "categories": [
+        "문서·글쓰기",
+        "회의·요약"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "회의록"
+      ],
+      "price": "부분유료",
+      "color": "#333333",
+      "initial": "N",
+      "added": "2026-12-31",
+      "favicon": "https://www.notion.com/front-static/shared/logos/block-sticker-v3.svg"
+    },
+    {
+      "name": "뤼튼",
+      "url": "https://wrtn.ai/",
+      "description": "한국어 글쓰기와 업무 문장에 맞춘 국내 AI예요.",
+      "categories": [
+        "문서·글쓰기"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "한국어"
+      ],
+      "price": "부분유료",
+      "color": "#d44f7a",
+      "initial": "뤼",
+      "added": "2026-12-31",
+      "favicon": "https://wrtn.ai/images/favicon.ico"
+    },
+    {
       "name": "NotebookLM",
       "url": "https://notebooklm.google.com/",
       "description": "내 문서를 넣고 질문하면 출처와 함께 답해줘요.",
@@ -54,25 +129,74 @@
         "회의·요약",
         "조사"
       ],
-      "price": "무료",
+      "price": "부분유료",
       "color": "#3b6fd4",
       "initial": "N",
       "added": "2026-12-31",
-      "isNew": true
+      "favicon": "https://www.gstatic.com/tailwind/_/static/branding/v6/light_mode/favicon/favicon.svg"
     },
     {
-      "name": "Perplexity",
-      "url": "https://www.perplexity.ai/",
-      "description": "검색 결과를 출처와 함께 요약해주는 AI 검색이에요.",
+      "name": "클로바노트",
+      "url": "https://clovanote.naver.com/",
+      "description": "한국어 회의와 강의를 녹음해 글과 요약으로 바꿔줘요.",
       "categories": [
-        "조사·검색"
+        "회의·요약"
       ],
       "tags": [
-        "조사·검색"
+        "회의록",
+        "한국어"
+      ],
+      "price": "무료",
+      "color": "#03a75a",
+      "initial": "클",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "다글로",
+      "url": "https://daglo.ai/",
+      "description": "녹음과 영상 속 말을 화자별로 나누어 회의록으로 정리해줘요.",
+      "categories": [
+        "회의·요약"
+      ],
+      "tags": [
+        "회의록",
+        "받아쓰기"
+      ],
+      "price": "부분유료",
+      "color": "#5b5bd6",
+      "initial": "다",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Fireflies.ai",
+      "url": "https://fireflies.ai/",
+      "description": "화상회의에 참여해 녹음, 받아쓰기, 요약을 자동으로 남겨줘요.",
+      "categories": [
+        "회의·요약"
+      ],
+      "tags": [
+        "화상회의",
+        "회의록"
+      ],
+      "price": "부분유료",
+      "color": "#7a4fd0",
+      "initial": "F",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Otter.ai",
+      "url": "https://otter.ai/",
+      "description": "회의와 강의 음성을 실시간으로 글로 바꾸고 핵심을 정리해줘요.",
+      "categories": [
+        "회의·요약"
+      ],
+      "tags": [
+        "받아쓰기",
+        "요약"
       ],
       "price": "부분유료",
       "color": "#1f7a8c",
-      "initial": "P",
+      "initial": "O",
       "added": "2026-12-31"
     },
     {
@@ -100,27 +224,28 @@
       ],
       "tags": [
         "발표·디자인",
-        "문서"
+        "도표"
       ],
-      "price": "무료",
+      "price": "부분유료",
       "color": "#d08a1f",
       "initial": "N",
-      "added": "2026-12-31",
-      "isNew": true
+      "added": "2026-12-31"
     },
     {
-      "name": "뤼튼",
-      "url": "https://wrtn.ai/",
-      "description": "한국어 글쓰기와 업무 문장에 맞춘 국내 AI예요.",
+      "name": "미리캔버스",
+      "url": "https://www.miricanvas.com/",
+      "description": "한국어 템플릿으로 카드뉴스와 발표 자료를 빠르게 만들 수 있어요.",
       "categories": [
-        "문서·글쓰기"
+        "발표·디자인",
+        "이미지·영상"
       ],
       "tags": [
-        "문서·글쓰기"
+        "디자인",
+        "카드뉴스"
       ],
-      "price": "무료",
-      "color": "#d44f7a",
-      "initial": "뤼",
+      "price": "부분유료",
+      "color": "#00a99d",
+      "initial": "미",
       "added": "2026-12-31"
     },
     {
@@ -138,6 +263,321 @@
       "price": "부분유료",
       "color": "#2aa8b5",
       "initial": "C",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Figma AI",
+      "url": "https://www.figma.com/ai/",
+      "description": "화면 디자인 파일 안에서 시안 수정과 프로토타입 제작을 도와줘요.",
+      "categories": [
+        "발표·디자인",
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "UI 디자인",
+        "프로토타입"
+      ],
+      "price": "부분유료",
+      "color": "#1e1e1e",
+      "initial": "F",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "description": "검색 결과를 출처와 함께 요약해주는 AI 검색이에요.",
+      "categories": [
+        "조사·검색"
+      ],
+      "tags": [
+        "조사·검색"
+      ],
+      "price": "부분유료",
+      "color": "#1f7a8c",
+      "initial": "P",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Consensus",
+      "url": "https://consensus.app/",
+      "description": "질문에 맞는 학술 논문을 찾아 근거와 함께 답을 정리해줘요.",
+      "categories": [
+        "조사·검색"
+      ],
+      "tags": [
+        "논문",
+        "근거"
+      ],
+      "price": "부분유료",
+      "color": "#315c9c",
+      "initial": "C",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Elicit",
+      "url": "https://elicit.com/",
+      "description": "논문을 검색하고 필요한 내용을 표로 뽑아 비교하기 좋아요.",
+      "categories": [
+        "조사·검색",
+        "데이터·엑셀"
+      ],
+      "tags": [
+        "논문",
+        "표 정리"
+      ],
+      "price": "부분유료",
+      "color": "#6c4ab6",
+      "initial": "E",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "DeepL",
+      "url": "https://www.deepl.com/translator",
+      "description": "문장과 문서의 뜻을 자연스럽게 옮기는 번역 도구예요.",
+      "categories": [
+        "번역·언어",
+        "문서·글쓰기"
+      ],
+      "tags": [
+        "번역",
+        "문서 번역"
+      ],
+      "price": "부분유료",
+      "color": "#0f2b46",
+      "initial": "D",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Grammarly",
+      "url": "https://www.grammarly.com/",
+      "description": "영어 문장의 문법과 표현을 다듬어 업무 메일에 쓰기 좋아요.",
+      "categories": [
+        "번역·언어",
+        "문서·글쓰기"
+      ],
+      "tags": [
+        "영어 교정",
+        "메일"
+      ],
+      "price": "부분유료",
+      "color": "#0e7a5f",
+      "initial": "G",
+      "added": "2026-12-31",
+      "favicon": "https://static-web.grammarly.com/cms/master/public/favicon.ico"
+    },
+    {
+      "name": "Julius AI",
+      "url": "https://julius.ai/",
+      "description": "엑셀과 CSV 파일을 넣고 질문하면 분석 결과와 차트를 만들어줘요.",
+      "categories": [
+        "데이터·엑셀"
+      ],
+      "tags": [
+        "데이터 분석",
+        "차트"
+      ],
+      "price": "부분유료",
+      "color": "#315c9c",
+      "initial": "J",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Better Analyst",
+      "url": "https://betteranalyst.com/",
+      "description": "엑셀 수식 작성부터 표 분석과 대시보드 제작까지 도와줘요.",
+      "categories": [
+        "데이터·엑셀"
+      ],
+      "tags": [
+        "엑셀 수식",
+        "대시보드"
+      ],
+      "price": "부분유료",
+      "color": "#176b56",
+      "initial": "B",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Muse",
+      "url": "https://github.com/features/copilot",
+      "description": "쓰던 편집기 안에서 코드 완성과 수정 제안을 받을 수 있어요.",
+      "categories": [
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "코딩",
+        "코드 완성"
+      ],
+      "price": "부분유료",
+      "color": "#24292f",
+      "initial": "G",
+      "added": "2026-12-31",
+      "favicon": "https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "name": "Cursor",
+      "url": "https://cursor.com/",
+      "description": "프로젝트 전체를 이해하며 코드를 고치는 AI 편집기예요.",
+      "categories": [
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "코딩",
+        "AI 편집기"
+      ],
+      "price": "부분유료",
+      "color": "#333333",
+      "initial": "C",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Lovable",
+      "url": "https://lovable.dev/",
+      "description": "만들고 싶은 웹앱을 설명하면 화면과 기능을 갖춘 초안을 만들어줘요.",
+      "categories": [
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "웹앱",
+        "프로토타입"
+      ],
+      "price": "부분유료",
+      "color": "#d44f7a",
+      "initial": "L",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "v0",
+      "url": "https://v0.app/",
+      "description": "설명만으로 웹 화면 시안을 만들고 코드로 이어가기 좋아요.",
+      "categories": [
+        "코딩·앱 제작",
+        "발표·디자인"
+      ],
+      "tags": [
+        "웹 화면",
+        "UI"
+      ],
+      "price": "부분유료",
+      "color": "#111111",
+      "initial": "v",
+      "added": "2026-12-31",
+      "favicon": "https://v0.app/assets/icon.svg"
+    },
+    {
+      "name": "Adobe Firefly",
+      "url": "https://firefly.adobe.com/",
+      "description": "업무용 이미지와 짧은 영상을 문장으로 만들어줘요.",
+      "categories": [
+        "이미지·영상"
+      ],
+      "tags": [
+        "이미지 생성",
+        "영상"
+      ],
+      "price": "부분유료",
+      "color": "#d7373f",
+      "initial": "A",
+      "added": "2026-12-31",
+      "favicon": "https://firefly.adobe.com/releases/6a95a4ae883649f2b57e5375d6db9adcb54fe33d/assets/fi_favicon-B5cV7Wia.ico"
+    },
+    {
+      "name": "Runway",
+      "url": "https://runway.com/",
+      "description": "문장이나 이미지로 짧은 영상을 만들고 편집할 수 있어요.",
+      "categories": [
+        "이미지·영상"
+      ],
+      "tags": [
+        "영상 생성",
+        "편집"
+      ],
+      "price": "부분유료",
+      "color": "#222222",
+      "initial": "R",
+      "added": "2026-12-31",
+      "favicon": "https://runway.com/icon.png?icon.35ps9bmugbe1e.png"
+    },
+    {
+      "name": "브루",
+      "url": "https://vrew.ai/",
+      "description": "영상 자막을 자동으로 만들고 글 고치듯 장면을 편집할 수 있어요.",
+      "categories": [
+        "이미지·영상",
+        "회의·요약"
+      ],
+      "tags": [
+        "자동 자막",
+        "영상 편집"
+      ],
+      "price": "부분유료",
+      "color": "#5b5bd6",
+      "initial": "브",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Descript",
+      "url": "https://www.descript.com/",
+      "description": "녹음과 영상을 글로 바꿔 문장을 지우며 편집할 수 있어요.",
+      "categories": [
+        "이미지·영상",
+        "음성·음악"
+      ],
+      "tags": [
+        "영상 편집",
+        "팟캐스트"
+      ],
+      "price": "부분유료",
+      "color": "#315c9c",
+      "initial": "D",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "description": "글을 자연스러운 목소리로 읽어주는 음성 생성 도구예요.",
+      "categories": [
+        "음성·음악"
+      ],
+      "tags": [
+        "AI 목소리",
+        "내레이션"
+      ],
+      "price": "부분유료",
+      "color": "#222222",
+      "initial": "E",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "타입캐스트",
+      "url": "https://typecast.ai/",
+      "description": "한국어 목소리로 영상 내레이션과 안내 음성을 만들 수 있어요.",
+      "categories": [
+        "음성·음악"
+      ],
+      "tags": [
+        "한국어 음성",
+        "내레이션"
+      ],
+      "price": "부분유료",
+      "color": "#7a4fd0",
+      "initial": "타",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Suno",
+      "url": "https://suno.com/",
+      "description": "주제와 분위기를 적으면 가사가 있는 노래를 만들어줘요.",
+      "categories": [
+        "음성·음악"
+      ],
+      "tags": [
+        "노래",
+        "배경음악"
+      ],
+      "price": "부분유료",
+      "color": "#c05a33",
+      "initial": "S",
       "added": "2026-12-31"
     }
   ]
