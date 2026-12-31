@@ -579,6 +579,402 @@
       "color": "#c05a33",
       "initial": "S",
       "added": "2026-12-31"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://chat.deepseek.com/",
+      "description": "웹 채팅은 무료로 쓸 수 있어요. 글 초안과 코딩 질문, 검색을 한곳에서 해요.",
+      "categories": [
+        "문서·글쓰기",
+        "조사·검색"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "코딩"
+      ],
+      "price": "무료",
+      "color": "#4d6bfe",
+      "initial": "D",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Qwen Studio",
+      "url": "https://chat.qwen.ai/",
+      "description": "무료 채팅으로 글쓰기, 검색, 문서와 이미지 작업을 시작할 수 있어요.",
+      "categories": [
+        "문서·글쓰기",
+        "조사·검색"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "조사"
+      ],
+      "price": "무료",
+      "color": "#6c3fd4",
+      "initial": "Q",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "description": "스튜디오 사용은 무료예요. Gemini 모델을 시험하고 앱 시제품을 만들 수 있어요.",
+      "categories": [
+        "코딩·앱 제작",
+        "데이터·엑셀"
+      ],
+      "tags": [
+        "앱 제작",
+        "API"
+      ],
+      "price": "무료",
+      "color": "#3b6fd4",
+      "initial": "G",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Google Stitch",
+      "url": "https://stitch.google.com/",
+      "description": "무료로 설명을 앱·웹 화면 시안으로 바꿔줘요. 하루 사용량 한도가 있어요.",
+      "categories": [
+        "발표·디자인",
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "UI 디자인",
+        "프로토타입"
+      ],
+      "price": "무료",
+      "color": "#1a73e8",
+      "initial": "S",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "description": "논문을 무료로 검색하고 한줄 요약과 인용 관계를 확인할 수 있어요.",
+      "categories": [
+        "조사·검색"
+      ],
+      "tags": [
+        "논문",
+        "조사·검색"
+      ],
+      "price": "무료",
+      "color": "#1857a4",
+      "initial": "S",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "파파고",
+      "url": "https://papago.naver.com/",
+      "description": "개인용 번역은 무료로 쓸 수 있어요. 문서와 이미지 번역에는 월 한도가 있어요.",
+      "categories": [
+        "번역·언어"
+      ],
+      "tags": [
+        "번역",
+        "한국어"
+      ],
+      "price": "무료",
+      "color": "#03a75a",
+      "initial": "파",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Google 번역",
+      "url": "https://translate.google.com/",
+      "description": "텍스트, 문서, 사진, 음성을 무료로 번역할 수 있어요.",
+      "categories": [
+        "번역·언어"
+      ],
+      "tags": [
+        "번역",
+        "문서 번역"
+      ],
+      "price": "무료",
+      "color": "#3b6fd4",
+      "initial": "G",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Teachable Machine",
+      "url": "https://teachablemachine.withgoogle.com/",
+      "description": "코딩 없이 이미지·소리·자세를 구분하는 AI 모델을 무료로 훈련할 수 있어요.",
+      "categories": [
+        "데이터·엑셀",
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "머신러닝",
+        "노코드"
+      ],
+      "price": "무료",
+      "color": "#e8710a",
+      "initial": "T",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Khroma",
+      "url": "https://khroma.co/",
+      "description": "좋아하는 색을 고르면 취향에 맞는 색 조합을 무료로 추천해줘요.",
+      "categories": [
+        "발표·디자인"
+      ],
+      "tags": [
+        "색상",
+        "디자인"
+      ],
+      "price": "무료",
+      "color": "#d44f7a",
+      "initial": "K",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Fontjoy",
+      "url": "https://fontjoy.com/",
+      "description": "제목과 본문에 어울리는 글꼴 조합을 무료로 추천해줘요.",
+      "categories": [
+        "발표·디자인"
+      ],
+      "tags": [
+        "글꼴",
+        "디자인"
+      ],
+      "price": "무료",
+      "color": "#333333",
+      "initial": "F",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Upscayl",
+      "url": "https://upscayl.org/",
+      "description": "데스크톱 앱은 무료예요. 내 컴퓨터에서 작은 이미지를 크게 키울 수 있어요.",
+      "categories": [
+        "이미지·영상"
+      ],
+      "tags": [
+        "이미지 확대",
+        "화질 개선"
+      ],
+      "price": "무료",
+      "color": "#0e7a5f",
+      "initial": "U",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com/",
+      "description": "데이터셋과 노트북, 무료 GPU·TPU 사용량을 제공해 데이터 분석을 연습할 수 있어요.",
+      "categories": [
+        "데이터·엑셀",
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "데이터 분석",
+        "노트북"
+      ],
+      "price": "무료",
+      "color": "#20a6c8",
+      "initial": "K",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Cline",
+      "url": "https://cline.bot/",
+      "description": "무료 오픈소스 코딩 에이전트예요. 연결하는 AI 모델 비용은 따로 들 수 있어요.",
+      "categories": [
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "코딩",
+        "오픈소스"
+      ],
+      "price": "무료",
+      "color": "#1e1e1e",
+      "initial": "C",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Buzz",
+      "url": "https://github.com/chidiwilliams/buzz",
+      "description": "무료 오픈소스 앱으로 녹음을 내 컴퓨터에서 글과 자막으로 바꿀 수 있어요.",
+      "categories": [
+        "회의·요약",
+        "음성·음악"
+      ],
+      "tags": [
+        "받아쓰기",
+        "자막"
+      ],
+      "price": "무료",
+      "color": "#b7791f",
+      "initial": "B",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "ComfyUI",
+      "url": "https://comfy.org/",
+      "description": "내 컴퓨터에서 쓰는 로컬 버전은 무료예요. 노드를 이어 이미지·영상 생성 과정을 만들어요.",
+      "categories": [
+        "이미지·영상"
+      ],
+      "tags": [
+        "이미지 생성",
+        "오픈소스"
+      ],
+      "price": "무료",
+      "color": "#5b5bd6",
+      "initial": "C",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Namelix",
+      "url": "https://namelix.com/",
+      "description": "사업·브랜드 이름 후보를 무료로 만들 수 있어요. 로고 파일은 따로 구매해요.",
+      "categories": [
+        "발표·디자인",
+        "문서·글쓰기"
+      ],
+      "tags": [
+        "이름 짓기",
+        "브랜딩"
+      ],
+      "price": "무료",
+      "color": "#c05a33",
+      "initial": "N",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "클로바더빙",
+      "url": "https://clovadubbing.naver.com/",
+      "description": "무료 플랜으로 매월 15,000자까지 한국어 음성을 만들 수 있어요. 출처 표기와 비영리 조건을 확인하세요.",
+      "categories": [
+        "음성·음악"
+      ],
+      "tags": [
+        "한국어 음성",
+        "더빙"
+      ],
+      "price": "부분유료",
+      "color": "#03a75a",
+      "initial": "클",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Adobe Podcast",
+      "url": "https://podcast.adobe.com/",
+      "description": "무료 플랜으로 하루 1시간까지 음성 잡음과 울림을 줄일 수 있어요.",
+      "categories": [
+        "음성·음악"
+      ],
+      "tags": [
+        "음성 정리",
+        "잡음 제거"
+      ],
+      "price": "부분유료",
+      "color": "#d92323",
+      "initial": "A",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "ResearchRabbit",
+      "url": "https://www.researchrabbit.ai/",
+      "description": "무료 플랜으로 논문 검색과 컬렉션을 쓸 수 있어요. 관련 논문을 지도로 이어서 찾아줘요.",
+      "categories": [
+        "조사·검색"
+      ],
+      "tags": [
+        "논문",
+        "조사·검색"
+      ],
+      "price": "부분유료",
+      "color": "#2e7d32",
+      "initial": "R",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Microsoft Clipchamp",
+      "url": "https://clipchamp.com/",
+      "description": "무료 플랜으로 AI 자막·음성과 워터마크 없는 1080p 영상 내보내기를 쓸 수 있어요.",
+      "categories": [
+        "이미지·영상",
+        "음성·음악"
+      ],
+      "tags": [
+        "영상 편집",
+        "AI 자막"
+      ],
+      "price": "부분유료",
+      "color": "#2564cf",
+      "initial": "C",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Duck.ai",
+      "url": "https://duck.ai/",
+      "description": "가입 없이 무료 모델로 질문하고 글 초안을 만들 수 있어요. 일일 사용 한도가 있어요.",
+      "categories": [
+        "문서·글쓰기",
+        "조사·검색"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "익명 채팅"
+      ],
+      "price": "부분유료",
+      "color": "#de5833",
+      "initial": "D",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Kimi",
+      "url": "https://www.kimi.com/",
+      "description": "무료 플랜으로 채팅과 파일 분석, 에이전트 작업을 시작할 수 있어요.",
+      "categories": [
+        "문서·글쓰기",
+        "조사·검색"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "파일 분석"
+      ],
+      "price": "부분유료",
+      "color": "#1e1e1e",
+      "initial": "K",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Mistral Vibe",
+      "url": "https://chat.mistral.ai/",
+      "description": "무료 플랜으로 채팅, 검색, 코딩을 제한 안에서 쓸 수 있어요.",
+      "categories": [
+        "문서·글쓰기",
+        "코딩·앱 제작"
+      ],
+      "tags": [
+        "문서·글쓰기",
+        "코딩"
+      ],
+      "price": "부분유료",
+      "color": "#e86a17",
+      "initial": "M",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "라이너",
+      "url": "https://liner.com/",
+      "description": "무료 플랜으로 출처가 붙은 AI 검색을 쓸 수 있어요. 파일 업로드와 크레딧 한도가 있어요.",
+      "categories": [
+        "조사·검색"
+      ],
+      "tags": [
+        "조사·검색",
+        "한국어"
+      ],
+      "price": "부분유료",
+      "color": "#5b5bd6",
+      "initial": "라",
+      "added": "2026-12-31"
     }
   ]
 }
