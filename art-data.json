@@ -1,1 +1,63 @@
-{"days":[{"date":"2026-12-31","paintings":[{"alt":"노을빛이 강물에 비치고 빈 벤치가 있는 강가 풍경 그림","id":"2026-12-31-river","image":"https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/art-images/2026-12-31-river.webp","mood":["고요함","그리움","아쉬움"],"note":"하루가 천천히 저무는 강가의 빛을 담은 그림이에요.","title":"노을 지는 강가"},{"alt":"아침 햇살과 초록 잎, 작은 들꽃이 있는 숲길 그림","id":"2026-12-31-forest","image":"https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/art-images/2026-12-31-forest.webp","mood":["희망","설렘","자유로움"],"note":"아침 햇살이 나뭇잎 사이로 스며드는 숲길 그림이에요.","title":"아침 숲길"},{"alt":"따뜻한 램프 빛과 김 나는 컵, 창밖 초승달이 있는 밤 풍경 그림","id":"2026-12-31-window","image":"https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/art-images/2026-12-31-window.webp","mood":["고요함","감사","피로"],"note":"따뜻한 불빛과 초승달이 함께 있는 창가 그림이에요.","title":"창가의 밤"}]}],"updated":"2026-12-31"}
+{
+  "days": [
+    {
+      "date": "2027-01-01",
+      "paintings": [
+        {
+          "id": "2027-01-01-sunrise-river",
+          "title": "새해 첫 해돋이 강가",
+          "mood": [
+            "희망",
+            "고요함",
+            "설렘"
+          ],
+          "note": "얼어붙은 강가에 새해 첫 햇살이 번지는 그림이에요.",
+          "alt": "눈 덮인 강가에 새해 첫 해가 떠오르고 작은 붉은 등이 빛나는 그림",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/art-images/2027-01-01-sunrise-river.webp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "paintings": [
+        {
+          "alt": "노을빛이 강물에 비치고 빈 벤치가 있는 강가 풍경 그림",
+          "id": "2026-12-31-river",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/art-images/2026-12-31-river.webp",
+          "mood": [
+            "고요함",
+            "그리움",
+            "아쉬움"
+          ],
+          "note": "하루가 천천히 저무는 강가의 빛을 담은 그림이에요.",
+          "title": "노을 지는 강가"
+        },
+        {
+          "alt": "아침 햇살과 초록 잎, 작은 들꽃이 있는 숲길 그림",
+          "id": "2026-12-31-forest",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/art-images/2026-12-31-forest.webp",
+          "mood": [
+            "희망",
+            "설렘",
+            "자유로움"
+          ],
+          "note": "아침 햇살이 나뭇잎 사이로 스며드는 숲길 그림이에요.",
+          "title": "아침 숲길"
+        },
+        {
+          "alt": "따뜻한 램프 빛과 김 나는 컵, 창밖 초승달이 있는 밤 풍경 그림",
+          "id": "2026-12-31-window",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/art-images/2026-12-31-window.webp",
+          "mood": [
+            "고요함",
+            "감사",
+            "피로"
+          ],
+          "note": "따뜻한 불빛과 초승달이 함께 있는 창가 그림이에요.",
+          "title": "창가의 밤"
+        }
+      ]
+    }
+  ],
+  "updated": "2027-01-01"
+}

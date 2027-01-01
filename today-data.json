@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "title": "새해 첫날, 한파와 함께 시작",
+      "summary": "2027년 첫 금요일입니다. 서울 아침 영하 14도의 한파와 해돋이 시각, 오늘부터 적용되는 최저임금, 사흘 연휴의 은행·증시 일정, 휘발유 최고가격 해제를 카드로 정리했습니다. 각 카드의 해설은 직접 쓴 문장이며, 자세한 기준은 출처에서 확인할 수 있습니다.",
+      "cards": [
+        {
+          "tag": "오늘 날씨",
+          "title": "서울 아침 -14도, 체감 -20도",
+          "short": "해돋이 보려면 꽁꽁 싸매세요.",
+          "body": "새해 첫날인 오늘 서울은 아침 최저 영하 14도, 낮 최고 영하 8도로 종일 영하권에 머물 전망입니다. 서울 전역에 한파주의보가 내려졌고 바람까지 불어 체감온도는 영하 20도 안팎까지 내려갈 수 있습니다. 서울 해돋이는 오전 7시 47분으로 예상되니, 나가신다면 목도리와 장갑까지 챙기세요. 출처: 기상청",
+          "comment": "미세먼지는 전국이 좋음 수준으로 예보됐습니다.",
+          "sourceLabel": "기상청 예보 (연합뉴스)",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261231142300530",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2027-01-01-cold.webp"
+        },
+        {
+          "tag": "제도 일정",
+          "title": "최저임금 오늘부터 시간급 10,700원",
+          "short": "주 40시간 월 환산 2,236,300원이에요.",
+          "body": "2027년 최저임금이 오늘부터 시간급 10,700원으로 적용됩니다. 지난해 10,320원보다 380원 오른 금액으로, 주 40시간·월 209시간 기준 월 환산액은 2,236,300원입니다. 업종 구분 없이 모든 사업장에 같게 적용되며, 오늘 이후 일한 시간부터 새 기준이 적용됩니다.",
+          "comment": "1월 급여명세서에서 시간급이 새 기준에 맞는지 확인해 보세요.",
+          "sourceLabel": "고용노동부 2027년 최저임금 고시",
+          "sourceUrl": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=19744",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2027-01-01-wage.webp"
+        },
+        {
+          "tag": "생활 일정",
+          "title": "신정 사흘 연휴, 은행은 4일부터",
+          "short": "증시는 4일 오전 10시에 열려요.",
+          "body": "오늘 신정은 금요일이라 주말까지 사흘 연휴가 이어집니다. 은행·관공서·우체국 창구는 오늘부터 3일까지 쉬고 4일 월요일부터 정상 업무를 합니다. 국내 주식시장도 쉬며, 새해 첫 거래일인 4일에는 평소보다 1시간 늦은 오전 10시에 정규시장이 열립니다.",
+          "comment": "연휴에 걸린 자동이체는 4일로 밀릴 수 있으니 잔액을 확인해 두세요.",
+          "sourceLabel": "연말연시 은행·증시 일정 정리",
+          "sourceUrl": "https://www.ajunews.com/view/20261209133947640",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2027-01-01-holiday.webp"
+        },
+        {
+          "tag": "생활 물가",
+          "title": "휘발유 최고가격, 오늘부터 해제",
+          "short": "주유소 값은 1월 중순쯤 더 내릴 전망이에요.",
+          "body": "정유사가 주유소에 공급하는 휘발유 가격의 상한이 오늘 0시부터 해제됐습니다. 경유와 등유의 최고가격은 각각 리터당 1,713원과 1,320원으로 유지됩니다. 정부는 해제 효과가 반영되면 1월 중순 이후 주유소 휘발유 값이 리터당 1,780원대까지 내려갈 수 있다고 전망했습니다.",
+          "comment": "당장 오늘 주유소 가격이 크게 바뀌지는 않으니, 급하지 않다면 며칠 지켜봐도 좋습니다.",
+          "sourceLabel": "산업통상부 발표 정리 (파이낸셜뉴스)",
+          "sourceUrl": "https://www.fnnews.com/news/202612311721042402",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2027-01-01-gasoline.webp"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "title": "올해 마지막 날, 눈과 함께 마무리",
