@@ -1,6 +1,53 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "days": [
+    {
+      "cards": [
+        {
+          "body": "새해 첫 주말인 오늘 서울은 아침 최저 영하 12도, 낮 최고 영하 4도로 종일 영하권에 머물 전망입니다. 중부와 경북을 중심으로 한파특보가 이어지고, 충남·전라 서해안에는 많은 곳 15cm 이상의 눈이 쌓일 수 있어 이동 전 최신 예보를 확인하는 편이 좋습니다. 미세먼지는 전 권역 좋음 수준으로 예보됐습니다. 출처: 기상청",
+          "comment": "일요일 밤에는 수도권에도 1~3cm 눈이 예보돼 월요일 출근길 빙판을 조심하세요.",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2027-01-02-cold.webp",
+          "short": "낮에도 -4도, 하루 종일 영하권이에요.",
+          "sourceLabel": "기상청 예보 (연합뉴스)",
+          "sourceUrl": "https://www.yna.co.kr/view/MYH20270101018500038?section=safe/video",
+          "tag": "오늘 날씨",
+          "title": "서울 -12도, 서해안 15cm 눈"
+        },
+        {
+          "body": "2027년 1월분부터 국민연금 보험료율은 전체 10.0%로, 근로자와 사업주가 각각 5.0%씩 부담합니다. 건강보험료율은 전체 7.19%로 동결됐고, 장기요양보험료는 건강보험료의 13.90%로 올랐습니다. 고용보험 실업급여 요율도 전체 2.0%가 돼 근로자 부담은 1.0%입니다.",
+          "comment": "1월 급여명세서에서 국민연금과 고용보험 공제액이 지난해와 달라졌는지 확인해 보세요.",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2027-01-02-insurance.webp",
+          "short": "국민연금 근로자 부담 5.0%로 올라요.",
+          "sourceLabel": "2027년 4대보험 요율 정리",
+          "sourceUrl": "https://lossmap.co.kr/articles/four-insurance-rates-2027/",
+          "tag": "제도 일정",
+          "title": "1월 급여, 4대보험 요율 달라져요"
+        },
+        {
+          "body": "2026년 귀속 연말정산 간소화 서비스가 1월 15일 금요일에 열릴 예정입니다. 회사가 일괄제공 서비스를 이용한다면 근로자와 부양가족이 1월 19일까지 자료 제공에 동의해야 국세청이 자료를 회사에 직접 보냅니다. 동의하지 않으면 홈택스에서 직접 내려받아 제출해야 합니다.",
+          "comment": "개통 첫날 자료는 바뀔 수 있으니, 제출 전에 한 번 더 확인하세요.",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2027-01-02-yearend.webp",
+          "short": "일괄제공 동의는 1월 19일까지예요.",
+          "sourceLabel": "국세청 일정 정리",
+          "sourceUrl": "https://haruinfotech.com/%ec%97%b0%eb%a7%90%ec%a0%95%ec%82%b0-%ea%b0%84%ec%86%8c%ed%99%84-%ec%84%9c%eb%b9%84%ec%8a%a4-2027/",
+          "tag": "생활 일정",
+          "title": "연말정산 간소화, 1월 15일 개통"
+        },
+        {
+          "body": "자동차세 1년 치를 미리 내는 연납 신청이 1월 16일부터 시작됩니다. 올해는 1월 31일이 일요일이라 2월 1일 월요일까지 신청·납부할 수 있습니다. 남은 기간에 연 5% 이자율을 적용해 공제하므로 실제 할인 폭은 연세액의 약 4.58%입니다. 위택스나 서울시 이택스에서 신청할 수 있습니다.",
+          "comment": "신청 전 위택스 공지와 관할 지자체 안내에서 최종 기한을 한 번 더 확인하세요.",
+          "image": "https://raw.githubusercontent.com/mintgyver/ilsangdesk-today/main/images/2027-01-02-cartax.webp",
+          "short": "1월에 미리 내면 약 4.58% 아껴요.",
+          "sourceLabel": "2027 자동차세 연납 일정 정리",
+          "sourceUrl": "https://moneysem.net/guide-car-tax-prepay.html",
+          "tag": "생활 팁",
+          "title": "자동차세 연납, 16일부터 신청"
+        }
+      ],
+      "date": "2027-01-02",
+      "summary": "2027년 첫 토요일입니다. 서울 영하 12도의 한파와 서해안 눈, 1월 급여부터 달라지는 4대보험 요율, 1월 15일 연말정산 간소화 개통, 1월 16일부터 시작되는 자동차세 연납을 카드로 정리했습니다. 각 카드의 해설은 직접 쓴 문장이며, 자세한 기준은 출처에서 확인할 수 있습니다.",
+      "title": "새해 첫 주말, 한파와 1월 일정"
+    },
     {
       "date": "2027-01-01",
       "title": "새해 첫날, 한파와 함께 시작",
